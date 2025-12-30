@@ -1,0 +1,5 @@
+[
+  { "id":"e1", "title":"Family Nature Trail", "audience":"Families", "date":"2026-01-10", "time":"10:00", "location":"Centre Entrance", "desc":"Guided walk with conservation mini-tasks." },
+  { "id":"e2", "title":"Kids Wildlife Workshop", "audience":"Children", "date":"2026-01-12", "time":"14:00", "location":"Education Room", "desc":"Learn what to do if you find an injured animal." },
+  { "id":"e3", "title":"Adult Conservation Talk", "audience":"Adults", "date":"2026-01-15", "time":"18:30", "location":"Lecture Hall", "desc":"How urban gardens can protect biodiversity." }
+]
